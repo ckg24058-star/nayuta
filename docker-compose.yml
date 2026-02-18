@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/code
+      - ./data:/code/data # DB永続化用
+    environment:
+      - PYTHONUNBUFFERED=1
